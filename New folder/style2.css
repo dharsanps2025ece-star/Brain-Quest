@@ -1,0 +1,32 @@
+
+#list
+{
+   
+    font-size: 30px;
+    color: black;
+}
+
+#box1
+{
+    
+   background-color: cyan;
+display: inline-block;
+border-radius: 10%;
+padding-right: 30px;
+
+
+}
+#box2
+{
+   background-color: cyan;
+display: inline-block;
+border-radius: 10%;
+padding-right: 30px;
+}
+#box3
+{
+   background-color: cyan;
+display: inline-block;
+border-radius: 10%;
+padding-right: 30px;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrainQuest - Math Quiz</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>BrainQuest - Math Quiz</h1>
+
+        <div id="quiz-box">
+            <h2 id="question">Question will appear here</h2>
+
+            <div class="option-grid">
+                <div class="option" onclick="selectOption(0)"></div>
+                <div class="option" onclick="selectOption(1)"></div>
+                <div class="option" onclick="selectOption(2)"></div>
+                <div class="option" onclick="selectOption(3)"></div>
+            </div>
+
+            <button id="next-btn" onclick="nextQuestion()">Next</button>
+        </div>
+
+        <h2 id="result"></h2>
+    </div>
+
+    <script src="java2.js"></script>
+
+</body>
+</html>

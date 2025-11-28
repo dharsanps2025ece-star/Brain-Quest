@@ -1,0 +1,36 @@
+body {
+    background: #222;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #333;
+    padding: 25px;
+    width: 350px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#options button {
+    display: block;
+    margin: 10px auto;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+#next-btn {
+    margin-top: 10px;
+    padding: 10px 20px;
+}
+#list
+{
+    padding: 100px;
+    margin: 1000px;
+}
